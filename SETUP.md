@@ -1,4 +1,4 @@
-# Dean Ham University - Question Bank Setup Guide
+# ChongPQ - Bingham University Setup Guide
 
 ## Quick Start
 
@@ -52,9 +52,9 @@ npm start
 
 ## Default Users
 Create these users for testing:
-- Admin: admin@deanham.edu / password123
-- Lecturer: lecturer@deanham.edu / password123
-- Student: student@deanham.edu / password123
+- Admin: admin@bingham.edu.ng / password123
+- Lecturer: lecturer@bingham.edu.ng / password123
+- Student: student@bingham.edu.ng / password123
 
 ## API Endpoints
 

@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: dean-ham-backend
+    name: chongpq-bingham-backend
     env: node
     buildCommand: cd backend && npm install
     startCommand: cd backend && npm start
@@ -11,7 +11,7 @@ services:
         sync: false
         
   - type: web
-    name: dean-ham-frontend
+    name: chongpq-bingham-frontend
     env: static
     buildCommand: cd frontend && npm install && npm run build
     staticPublishPath: ./frontend/build

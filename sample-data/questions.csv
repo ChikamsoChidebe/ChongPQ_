@@ -1,0 +1,4 @@
+question,option1,option2,option3,option4,correctAnswer,explanation,course,topic,level,difficulty
+"What is the capital of Nigeria?","Lagos","Abuja","Kano","Port Harcourt",1,"Abuja is the capital city of Nigeria","Geography","African Geography","100L","easy"
+"Which programming language is known for web development?","Python","JavaScript","C++","Java",1,"JavaScript is primarily used for web development","Computer Science","Programming","200L","medium"
+"What is 2 + 2?","3","4","5","6",1,"Basic arithmetic: 2 + 2 = 4","Mathematics","Arithmetic","100L","easy"
